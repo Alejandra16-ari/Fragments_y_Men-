@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/drawer_favoritos"
+            android:title="Favoritos"
+            android:icon="@android:drawable/star_big_off"/>
+
+        <item
+            android:id="@+id/drawer_catalogo"
+            android:title="@string/catalogo"
+            android:icon="@android:drawable/star_big_on"/>
+
+        <item
+            android:id="@+id/drawer_compras"
+            android:title="@string/compras"
+            android:icon="@android:drawable/star_off"/>
+
+        <item
+            android:id="@+id/drawer_carrito"
+            android:title="@string/carrito"
+            android:icon="@android:drawable/star_on"/>
+
+    </group>
+
+</menu>

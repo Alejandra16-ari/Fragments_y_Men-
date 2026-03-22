@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Taller</string>
+    <string name="nombreapp">NombreDeLaApp</string>
+    <string name="nombreestudiante">AlejandraArias</string>
+    <string name="textoinvitacion">Inicia una nueva aventura con NombreDeLaApp y descubre una nueva forma de ver el mundo</string>
+    <string name="botoncomienza">Comienza</string>
+    <string name="registro">Registrate</string>
+    <string name="textoiniciasesion">La aventura está por iniciar,\npor favor inicia sesión</string>
+    <string name="usuario">Usuario</string>
+    <string name="contraseña">Contraseña</string>
+    <string name="botoningresar">Ingresar</string>
+    <string name="recuperacontraseña">Recupera Tu Contraseña</string>
+    <string name="nocuenta">No Tienes Cuenta ?</string>
+    <string name="registrate">Registrate</string>
+    <string name="tituloregistro">Registro</string>
+    <string name="apellidos">Apellidos</string>
+    <string name="correo">Correo electronico</string>
+    <string name="terminos">Acepto los Términos y Condiciones</string>
+    <string name="registrarse">Registrarse</string>
+    <string name="iniciarsesion">Inicia sesión</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="mi_tienda">Mi tienda</string>
+    <string name="inicio">Inicio</string>
+    <string name="catalogo">Catalogo</string>
+    <string name="favoritos">Favoritos</string>
+    <string name="carrito">Carrito</string>
+    <string name="compras">Compras</string>
+    <string name="navigation_drawer_open">Menu Abierto</string>
+    <string name="navigation_drawer_close">Menu Cerrado</string>
+</resources>

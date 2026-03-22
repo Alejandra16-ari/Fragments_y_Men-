@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/colorprincipal"
+    android:padding="24dp"
+    tools:context=".auth.RegistroActivity">
+
+    <ImageView
+        android:id="@+id/btnvolver"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:src="@drawable/devolver"
+        android:layout_marginBottom="10dp"/>
+
+    <ImageView
+        android:id="@+id/imageView3"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:src="@drawable/logotipo"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="10dp"/>
+
+    <TextView
+        android:id="@+id/tituloregistro"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/tituloregistro"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="25dp"/>
+
+    <EditText
+        android:id="@+id/usuario"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="@string/usuario"
+        android:background="@drawable/style_edit_text"
+        android:paddingStart="20dp"
+        android:textColor="@color/black"
+        android:layout_marginBottom="15dp"/>
+
+    <EditText
+        android:id="@+id/apellidos"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="@string/apellidos"
+        android:background="@drawable/style_edit_text"
+        android:paddingStart="20dp"
+        android:textColor="@color/black"
+        android:layout_marginBottom="15dp"/>
+
+    <EditText
+        android:id="@+id/correo"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="@string/correo"
+        android:inputType="textEmailAddress"
+        android:background="@drawable/style_edit_text"
+        android:paddingStart="20dp"
+        android:textColor="@color/black"
+        android:layout_marginBottom="15dp"/>
+
+    <EditText
+        android:id="@+id/contraseña"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="@string/contraseña"
+        android:inputType="textPassword"
+        android:background="@drawable/style_edit_text"
+        android:paddingStart="20dp"
+        android:textColor="@color/black"
+        android:layout_marginBottom="15dp"/>
+
+    <EditText
+        android:id="@+id/recuperarcontraseña"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="@string/recuperacontraseña"
+        android:inputType="textPassword"
+        android:background="@drawable/style_edit_text"
+        android:paddingStart="20dp"
+        android:textColor="@color/black"
+        android:layout_marginBottom="20dp"/>
+
+    <CheckBox
+        android:id="@+id/terminos"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/terminos"
+        android:textColor="@android:color/white"
+        android:layout_marginBottom="25dp"/>
+
+    <Button
+        android:id="@+id/registrarse"
+        android:layout_width="220dp"
+        android:layout_height="55dp"
+        android:text="@string/registrarse"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:backgroundTint="#1770CF"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="25dp"/>
+
+    <TextView
+        android:id="@+id/iniciarsesion"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/iniciarsesion"
+        android:textColor="@color/letraverde"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_gravity="center_horizontal"/>
+
+</LinearLayout>
